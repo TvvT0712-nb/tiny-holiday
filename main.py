@@ -14,6 +14,10 @@ ENTRY = (
 OUTPUT_PATH = "/output/entry.txt"
 
 
+def entry_length():
+    return len(ENTRY)
+
+
 def write_entry(path=OUTPUT_PATH):
     directory = os.path.dirname(os.path.abspath(path))
     os.makedirs(directory, exist_ok=True)
