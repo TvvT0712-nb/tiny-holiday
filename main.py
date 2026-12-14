@@ -3,7 +3,7 @@ ENTRY=("Junk Drawer Amnesty Day: Open it, hold up one useless thing, "
 "pardon it aloud, and let it stay another year—no explanation required.")
 OUTPUT_PATH="/output/entry.txt"
 def entry_length():
-    return len(ENTRY)
+    return len(ENTRY.encode("utf-8"))
 def holiday_name():
     return ENTRY.split(":",1)[0]
 def ritual():
